@@ -1,0 +1,6 @@
+build/
+bin/
+tickets.txt
+.vscode/
+.vs/
+out/
